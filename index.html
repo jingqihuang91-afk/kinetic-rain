@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>雨夜频率 · Kinetic Rain</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23091014'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='sans-serif' font-size='18' fill='%23b9ff3d'%3EKR%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="city" aria-label="动态雨夜城市"></canvas>
+  <div class="grain"></div>
+  <header>
+    <div class="brand"><span class="brand-mark">KR</span><div><strong>雨夜频率</strong><span>KINETIC RAIN / 001</span></div></div>
+    <button id="soundButton" class="icon-button" type="button" aria-label="开启环境音"><span class="sound-bars"><i></i><i></i><i></i></span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">LIVE ATMOSPHERE <span></span> <b id="temperature">17°</b></p>
+      <h1><span>城市在雨中</span><em>重新呼吸</em></h1>
+      <p class="description">移动你的指针，改变雨的节奏。<br />每一次停留，都会留下不同的光。</p>
+    </section>
+    <aside class="telemetry">
+      <div class="time-wrap"><span id="time">02:17</span><small id="date">2026.12.29 / TUE</small></div>
+      <div class="metrics"><div><span>RAIN</span><strong id="rainValue">68%</strong></div><div><span>WIND</span><strong id="windValue">12 KM/H</strong></div></div>
+    </aside>
+  </main>
+  <footer>
+    <div class="weather"><span class="weather-dot"></span><div><small>CURRENT STATE</small><strong id="state">LIGHT RAIN</strong></div></div>
+    <button id="shiftButton" type="button"><span>CHANGE ATMOSPHERE</span><b>↗</b></button>
+  </footer>
+  <div class="cursor-ring" id="cursor"></div>
+  <script src="app.js"></script>
+</body>
+</html>
